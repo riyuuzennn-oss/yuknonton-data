@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "title": "One Punch Man",
+  "type": "anime",
+  "info": "Tambahanku, 480p",
+  "links": [
+   "https://youtu.be/6C31Vpck0vM?feature=shared"
+  ],
+  "quality": "480p",
+  "desc": "",
+  "sub": "",
+  "versions": [],
+  "banner": "file:my04rdf61",
+  "seasons": [
+   {
+    "n": 1,
+    "start": 0
+   }
+  ]
+ }
+]
